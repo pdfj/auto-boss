@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g1" cx="70%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#ff8a3c" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#cc0000" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221008"/><stop offset="100%" stop-color="#070707"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#b1)"/>
+  <rect width="800" height="600" fill="url(#g1)"/>
+  <!-- van -->
+  <g transform="translate(120,250)">
+    <path d="M0,180 L0,60 Q4,30 40,28 L300,28 Q360,30 420,90 L520,110 Q560,118 560,160 L560,180 Z" fill="#0c0c0e" stroke="#cc0000" stroke-width="3" stroke-opacity="0.7"/>
+    <rect x="60" y="56" width="180" height="70" rx="6" fill="#150a0c" stroke="#cc0000" stroke-width="2" stroke-opacity="0.4"/>
+    <path d="M320,60 L300,110 L430,100 Q400,64 360,60 Z" fill="#1a0a0c" stroke="#888" stroke-width="1.5" stroke-opacity="0.3"/>
+    <circle cx="120" cy="180" r="50" fill="#0a0a0a" stroke="#cc0000" stroke-width="4" stroke-opacity="0.7"/>
+    <circle cx="120" cy="180" r="22" fill="#161616" stroke="#aaa" stroke-width="2" stroke-opacity="0.4"/>
+    <circle cx="450" cy="180" r="50" fill="#0a0a0a" stroke="#cc0000" stroke-width="4" stroke-opacity="0.7"/>
+    <circle cx="450" cy="180" r="22" fill="#161616" stroke="#aaa" stroke-width="2" stroke-opacity="0.4"/>
+    <text x="90" y="105" font-family="Arial Black, sans-serif" font-size="26" fill="#cc0000" font-weight="bold" opacity="0.85">AUTO BOSS</text>
+  </g>
+  <radialGradient id="v1" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.7"/></radialGradient>
+  <rect width="800" height="600" fill="url(#v1)"/>
+</svg>

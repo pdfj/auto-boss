@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="hglow" cx="72%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ff2a2a" stop-opacity="0.55"/>
+      <stop offset="38%" stop-color="#cc0000" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#cc0000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0507"/>
+      <stop offset="45%" stop-color="#0c0c0e"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cc0000" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#hbg)"/>
+  <rect width="1600" height="900" fill="url(#hglow)"/>
+
+  <!-- light rays -->
+  <g opacity="0.25" filter="url(#soft)">
+    <polygon points="1100,-100 1400,-100 900,900 700,900" fill="#cc0000" opacity="0.4"/>
+    <polygon points="1250,-100 1380,-100 1050,900 950,900" fill="#ff3030" opacity="0.3"/>
+  </g>
+
+  <!-- car silhouette -->
+  <g transform="translate(150,470)" opacity="0.9">
+    <path d="M40,210 L40,150 Q60,90 160,80 L380,70 Q470,60 540,120 L760,150 Q860,160 900,210 L900,250 L40,250 Z"
+          fill="#000" stroke="#cc0000" stroke-width="2" stroke-opacity="0.5"/>
+    <path d="M180,82 L360,74 L470,118 L250,124 Z" fill="#1a0a0c" stroke="#cc0000" stroke-width="1.5" stroke-opacity="0.4"/>
+    <circle cx="230" cy="250" r="62" fill="#0a0a0a" stroke="#cc0000" stroke-width="3" stroke-opacity="0.6"/>
+    <circle cx="230" cy="250" r="30" fill="#141414" stroke="#888" stroke-width="2" stroke-opacity="0.4"/>
+    <circle cx="710" cy="250" r="62" fill="#0a0a0a" stroke="#cc0000" stroke-width="3" stroke-opacity="0.6"/>
+    <circle cx="710" cy="250" r="30" fill="#141414" stroke="#888" stroke-width="2" stroke-opacity="0.4"/>
+    <!-- headlight glow -->
+    <ellipse cx="895" cy="170" rx="40" ry="18" fill="#ff5a3c" opacity="0.7" filter="url(#soft)"/>
+  </g>
+
+  <!-- mechanic silhouette, leaning over engine -->
+  <g transform="translate(980,300)" opacity="0.95">
+    <ellipse cx="60" cy="380" rx="160" ry="30" fill="#000" opacity="0.6" filter="url(#soft)"/>
+    <path d="M30,40 q40,-30 80,0 q14,16 6,40 l-10,30 q40,10 50,60 l16,140 q4,40 -30,42 l-150,0 q-30,-2 -26,-40 l18,-150 q10,-46 56,-52 l-8,-30 q-10,-26 8,-40 z"
+          fill="#0d0d0f" stroke="#cc0000" stroke-width="2" stroke-opacity="0.45"/>
+    <circle cx="70" cy="30" r="34" fill="#101012" stroke="#cc0000" stroke-width="2" stroke-opacity="0.4"/>
+    <!-- rim light -->
+    <path d="M30,40 q40,-30 80,0" fill="none" stroke="#ff4d4d" stroke-width="3" stroke-opacity="0.5"/>
+    <path d="M-44,180 l-60,40" stroke="#cc0000" stroke-width="10" stroke-linecap="round" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- floor reflection -->
+  <rect y="700" width="1600" height="200" fill="url(#floor)"/>
+
+  <!-- embers -->
+  <g fill="#ff5a3c">
+    <circle cx="1120" cy="240" r="2.5" opacity="0.8"/>
+    <circle cx="1180" cy="320" r="1.8" opacity="0.6"/>
+    <circle cx="1050" cy="180" r="2" opacity="0.7"/>
+    <circle cx="900" cy="300" r="1.5" opacity="0.5"/>
+    <circle cx="1240" cy="260" r="2.2" opacity="0.6"/>
+    <circle cx="1010" cy="120" r="1.6" opacity="0.5"/>
+  </g>
+
+  <!-- vignette -->
+  <rect width="1600" height="900" fill="url(#hbg)" opacity="0"/>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0.75"/>
+  </radialGradient>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

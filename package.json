@@ -1,0 +1,14 @@
+{
+  "name": "auto-boss-website",
+  "version": "1.0.0",
+  "description": "Cinematic, premium website for Auto Boss — mobile mechanic & auto electrician.",
+  "private": true,
+  "scripts": {
+    "images": "node generate-images.js",
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "dependencies": {
+    "@google/genai": "^0.21.0"
+  }
+}

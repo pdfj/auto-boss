@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g3" cx="40%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#ff2a2a" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#cc0000" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a0608"/><stop offset="100%" stop-color="#060606"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#b3)"/>
+  <rect width="800" height="600" fill="url(#g3)"/>
+  <!-- scanner device -->
+  <g transform="translate(250,150)">
+    <rect x="0" y="0" width="300" height="220" rx="20" fill="#0d0d0f" stroke="#cc0000" stroke-width="3" stroke-opacity="0.7"/>
+    <rect x="24" y="24" width="252" height="140" rx="8" fill="#020806" stroke="#1f6f4a" stroke-width="2"/>
+    <!-- waveform -->
+    <polyline points="36,120 80,120 100,70 130,150 160,90 190,120 240,120 264,120" fill="none" stroke="#2dff7a" stroke-width="3"/>
+    <text x="36" y="50" font-family="monospace" font-size="16" fill="#2dff7a">OBD-II SCAN</text>
+    <circle cx="60" cy="192" r="10" fill="#cc0000"/>
+    <circle cx="100" cy="192" r="10" fill="#444"/>
+    <rect x="200" y="184" width="76" height="18" rx="9" fill="#222"/>
+  </g>
+  <!-- cable -->
+  <path d="M400,370 C420,440 300,470 260,540" fill="none" stroke="#cc0000" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <rect x="232" y="535" width="56" height="30" rx="6" fill="#0d0d0f" stroke="#888" stroke-width="2" opacity="0.7"/>
+  <radialGradient id="v3" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.7"/></radialGradient>
+  <rect width="800" height="600" fill="url(#v3)"/>
+</svg>

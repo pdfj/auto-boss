@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <title>Auto Boss — Mobile Mechanic & Auto Electrician | We Come To You</title>
+  <meta name="description" content="Auto Boss is Cape Town's trusted mobile mechanic and auto electrician. Stranded roadside or need a service at home? We come to you — fully equipped, available now. Call +27 60 399 4449." />
+  <meta name="keywords" content="mobile mechanic, auto electrician, vehicle diagnostics, roadside assistance, car service, Cape Town, Auto Boss" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Auto Boss — Mobile Mechanic & Auto Electrician" />
+  <meta property="og:description" content="We come to you. Mobile mechanic & auto electrician. Available now — +27 60 399 4449." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="public/images/hero-mechanic.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="public/images/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="Auto Boss home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 3l18 8v12c0 11.5-7.7 19.5-18 22C13.7 42.5 6 34.5 6 23V11l18-8z" fill="#0A0A0A" stroke="#CC0000" stroke-width="2"/>
+            <path d="M24 13l-7 12h5l-2 10 11-14h-5l3-8z" fill="#CC0000"/>
+          </svg>
+        </span>
+        <span class="brand-text">AUTO<span class="brand-accent">BOSS</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+27603994449" class="nav-call">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
+          Call Now
+        </a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img src="public/images/hero-mechanic.svg" alt="Auto Boss mechanic working on a car engine under dramatic red lighting" class="hero-img" id="heroImg" onerror="this.style.display='none'" />
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="hero-content">
+      <span class="badge-available">
+        <span class="badge-dot" aria-hidden="true"></span>
+        Available Now — 24/7 Callouts
+      </span>
+
+      <h1 class="hero-title">
+        <span class="hero-title-top">AUTO</span>
+        <span class="hero-title-bottom">BOSS</span>
+      </h1>
+
+      <p class="hero-sub">Mobile Mechanic &amp; Auto Electrician — <span class="nowrap">We Come To You</span></p>
+
+      <p class="hero-desc">Broken down? Won't start? Warning light on? Stay where you are. Our fully-equipped technicians come to your roadside, home or office and fix it right — the first time.</p>
+
+      <div class="hero-cta">
+        <a href="tel:+27603994449" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
+          Call Now
+        </a>
+        <a href="#services" class="btn btn-ghost">Our Services</a>
+      </div>
+
+      <div class="hero-trust">
+        <div class="trust-item"><strong>4.9★</strong><span>Customer Rated</span></div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><strong>30min</strong><span>Avg. Response</span></div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><strong>100%</strong><span>Mobile Service</span></div>
+      </div>
+    </div>
+
+    <a href="#services" class="scroll-cue" aria-label="Scroll down">
+      <span class="scroll-cue-text">SCROLL</span>
+      <span class="scroll-cue-line"></span>
+    </a>
+  </section>
+
+  <!-- Marquee strip -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>MOBILE MECHANIC</span><span class="dot">●</span>
+      <span>AUTO ELECTRICIAN</span><span class="dot">●</span>
+      <span>DIAGNOSTICS</span><span class="dot">●</span>
+      <span>ROADSIDE ASSISTANCE</span><span class="dot">●</span>
+      <span>SERVICING</span><span class="dot">●</span>
+      <span>WE COME TO YOU</span><span class="dot">●</span>
+      <span>MOBILE MECHANIC</span><span class="dot">●</span>
+      <span>AUTO ELECTRICIAN</span><span class="dot">●</span>
+      <span>DIAGNOSTICS</span><span class="dot">●</span>
+      <span>ROADSIDE ASSISTANCE</span><span class="dot">●</span>
+      <span>SERVICING</span><span class="dot">●</span>
+      <span>WE COME TO YOU</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Expertise</span>
+        <h2 class="section-title">WHAT WE <span class="text-red">FIX</span></h2>
+        <p class="section-lead">From dead batteries to full engine diagnostics — one call, and our workshop comes to you.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal" style="--i:0">
+          <div class="service-img" style="--bg:url('public/images/service-mobile.svg')"></div>
+          <div class="service-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13l2-5a2 2 0 012-1.3h10A2 2 0 0119 8l2 5v5a1 1 0 01-1 1h-1a2 2 0 01-4 0H9a2 2 0 01-4 0H4a1 1 0 01-1-1v-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>
+            </span>
+            <h3>Mobile Mechanic</h3>
+            <p>Repairs and servicing at your location. No tow truck, no waiting room — we bring the garage to your driveway.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="--i:1">
+          <div class="service-img" style="--bg:url('public/images/service-electrician.svg')"></div>
+          <div class="service-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+            </span>
+            <h3>Auto Electrician</h3>
+            <p>Wiring, alternators, starters, batteries and electrical faults traced and repaired by qualified auto-electricians.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="--i:2">
+          <div class="service-img" style="--bg:url('public/images/service-diagnostics.svg')"></div>
+          <div class="service-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12h4l2 6 4-14 2 8h6"/></svg>
+            </span>
+            <h3>Diagnostics &amp; Fault Finding</h3>
+            <p>Engine light on? We plug in professional OBD scanners to pinpoint the exact fault — no guesswork, no upsell.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="--i:3">
+          <div class="service-img" style="--bg:url('public/images/hero-mechanic.svg')"></div>
+          <div class="service-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14.7 6.3a4 4 0 00-5.4 5.4l-6 6a1.5 1.5 0 002.1 2.1l6-6a4 4 0 005.4-5.4l-2.5 2.5-2.1-2.1 2.5-2.5z"/></svg>
+            </span>
+            <h3>Servicing &amp; Maintenance</h3>
+            <p>Oil, filters, plugs, fluids and full health checks. Keep your vehicle reliable with scheduled servicing at home.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="--i:4">
+          <div class="service-img" style="--bg:url('public/images/service-mobile.svg')"></div>
+          <div class="service-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <h3>Roadside Assistance</h3>
+            <p>Stranded on the highway? Jump-starts, lockouts, flat tyres and won't-starts — fast emergency callouts, day or night.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="--i:5">
+          <div class="service-img" style="--bg:url('public/images/service-diagnostics.svg')"></div>
+          <div class="service-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
+            </span>
+            <h3>Brake &amp; Clutch</h3>
+            <p>Grinding, slipping or spongy pedal? Brake pads, discs and clutch repairs done safely, on-site, with quality parts.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="why section" id="why">
+    <div class="why-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">The Auto Boss Difference</span>
+        <h2 class="section-title">WHY DRIVERS <span class="text-red">TRUST US</span></h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat reveal" style="--i:0">
+          <span class="stat-num" data-count="100" data-suffix="%">0%</span>
+          <span class="stat-line" aria-hidden="true"></span>
+          <h3>We Come To You</h3>
+          <p>Roadside, home or work — our mobile workshop is fully equipped to handle it on the spot.</p>
+        </div>
+        <div class="stat reveal" style="--i:1">
+          <span class="stat-num" data-count="30" data-suffix="min">0min</span>
+          <span class="stat-line" aria-hidden="true"></span>
+          <h3>Fast Response</h3>
+          <p>Average 30-minute response on emergency callouts across the metro. No long waits when you're stuck.</p>
+        </div>
+        <div class="stat reveal" style="--i:2">
+          <span class="stat-num" data-count="15" data-suffix="+ yrs">0</span>
+          <span class="stat-line" aria-hidden="true"></span>
+          <h3>Expert Technicians</h3>
+          <p>Qualified, vetted mechanics and auto-electricians with 15+ years of combined hands-on experience.</p>
+        </div>
+        <div class="stat reveal" style="--i:3">
+          <span class="stat-num" data-count="0" data-prefix="R" data-suffix=" Hidden Fees">R0</span>
+          <span class="stat-line" aria-hidden="true"></span>
+          <h3>Honest Pricing</h3>
+          <p>Upfront quotes before we lift a spanner. No surprises, no inflated bills — just fair, transparent rates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <div class="about-img-frame">
+          <img src="public/images/about-portrait.svg" alt="Confident Auto Boss technician in uniform standing beside a vehicle" onerror="this.parentElement.classList.add('img-missing')" />
+          <div class="about-img-glow" aria-hidden="true"></div>
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-num">24/7</span>
+          <span class="about-badge-text">Emergency<br>Callouts</span>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <span class="eyebrow">Who We Are</span>
+        <h2 class="section-title">BUILT FOR THE <span class="text-red">BREAKDOWN</span></h2>
+        <p class="about-lead">Auto Boss is Cape Town's trusted mobile mechanic and auto electrician. Whether you're stranded on the side of the road or need a full service at home — we come to you, fully equipped and ready to fix it right the first time.</p>
+        <ul class="about-list">
+          <li><span class="check" aria-hidden="true">✓</span> Fully-stocked mobile workshop vehicles</li>
+          <li><span class="check" aria-hidden="true">✓</span> Qualified mechanics &amp; auto-electricians</li>
+          <li><span class="check" aria-hidden="true">✓</span> Quality parts &amp; workmanship warranty</li>
+          <li><span class="check" aria-hidden="true">✓</span> Transparent quotes, no hidden costs</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Book A Callout</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section" id="contact">
+    <div class="contact-bg" aria-hidden="true"></div>
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Get Help Now</span>
+        <h2 class="section-title">CAR TROUBLE? <span class="text-red">CALL THE BOSS.</span></h2>
+        <p class="contact-lead">One call and we're on the way. Tell us where you are and what's wrong — we'll handle the rest.</p>
+
+        <a href="tel:+27603994449" class="phone-big">
+          <span class="phone-label">Tap to call</span>
+          +27 60 399 4449
+        </a>
+
+        <div class="contact-actions">
+          <a href="tel:+27603994449" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
+            Call Now
+          </a>
+          <a href="https://wa.me/27603994449?text=Hi%20Auto%20Boss%2C%20I%20need%20help%20with%20my%20vehicle" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.8-.6-3-1.3-5-4.4-5.1-4.6-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.2.2-.4.4-.2.7.2.4.9 1.4 1.9 2.3 1.3 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l.8-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.3z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-meta">
+          <div><strong>Service Area</strong><span>Cape Town &amp; surrounds</span></div>
+          <div><strong>Hours</strong><span>Mon–Sun · 24/7 callouts</span></div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <h3 class="form-title">Request a Callout</h3>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required />
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 060 399 4449" required />
+        </div>
+        <div class="field">
+          <label for="vehicle">Vehicle</label>
+          <input type="text" id="vehicle" name="vehicle" placeholder="Make, model &amp; year" />
+        </div>
+        <div class="field">
+          <label for="issue">What's the issue?</label>
+          <textarea id="issue" name="issue" rows="4" placeholder="Describe the problem and your location" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block btn-glow">Send Request</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 3l18 8v12c0 11.5-7.7 19.5-18 22C13.7 42.5 6 34.5 6 23V11l18-8z" fill="#0A0A0A" stroke="#CC0000" stroke-width="2"/>
+              <path d="M24 13l-7 12h5l-2 10 11-14h-5l3-8z" fill="#CC0000"/>
+            </svg>
+          </span>
+          <span class="brand-text">AUTO<span class="brand-accent">BOSS</span></span>
+        </a>
+        <p class="footer-tag">We Come To You.</p>
+        <p class="footer-desc">Cape Town's mobile mechanic &amp; auto electrician. Fully equipped. Always ready.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Mobile Mechanic</a></li>
+          <li><a href="#services">Auto Electrician</a></li>
+          <li><a href="#services">Diagnostics</a></li>
+          <li><a href="#services">Servicing</a></li>
+          <li><a href="#services">Roadside Assistance</a></li>
+          <li><a href="#services">Brake &amp; Clutch</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+27603994449">+27 60 399 4449</a></li>
+          <li><a href="https://wa.me/27603994449" target="_blank" rel="noopener">WhatsApp Us</a></li>
+          <li>Cape Town &amp; surrounds</li>
+          <li>Mon–Sun · 24/7</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Auto Boss. All Rights Reserved.</p>
+      <p class="footer-credit">Mobile Mechanic &amp; Auto Electrician</p>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING WHATSAPP ============ -->
+  <a href="https://wa.me/27603994449?text=Hi%20Auto%20Boss%2C%20I%20need%20help%20with%20my%20vehicle" class="wa-float" target="_blank" rel="noopener" aria-label="Chat with Auto Boss on WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.8-.6-3-1.3-5-4.4-5.1-4.6-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.2.2-.4.4-.2.7.2.4.9 1.4 1.9 2.3 1.3 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l.8-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.3z"/></svg>
+    <span class="wa-pulse" aria-hidden="true"></span>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
